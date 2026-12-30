@@ -17,6 +17,7 @@
  .channel table tbody{display:block}
  .channel table tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 9px;padding:22px 18px;border-top:1px solid var(--line);background:#fff}
  .channel table tbody td{display:block;min-width:0;width:auto;padding:0;border:0;white-space:normal}
+ .channel table .mobile-subs{display:block}
  .channel table .video-title{grid-column:1/-1;font-size:15px;line-height:1.6;font-weight:700;padding-bottom:3px}
  .channel table .video-title a{text-decoration:underline;text-decoration-color:#b9cbd8;text-underline-offset:4px}
  .channel .metric-label{display:block;font:700 9px/1.5 'DM Sans',Arial,sans-serif;letter-spacing:.055em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
